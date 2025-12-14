@@ -1,0 +1,7 @@
+# Eclipse / STS
+.metadata/
+.settings/
+bin/
+
+# OS
+.DS_Store
